@@ -200,3 +200,4 @@ cython_debug/
 mlruns/
 runs/
 preprocessed_data/
+.venv/
